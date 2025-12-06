@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.fd38a36f.css",
+    "main.js": "/static/js/main.8b2f1804.js",
+    "static/js/453.70643455.chunk.js": "/static/js/453.70643455.chunk.js",
+    "static/media/materigo-logo.png": "/static/media/materigo-logo.b1581f9fd60098aa3ad8.png",
+    "index.html": "/index.html",
+    "main.fd38a36f.css.map": "/static/css/main.fd38a36f.css.map",
+    "main.8b2f1804.js.map": "/static/js/main.8b2f1804.js.map",
+    "453.70643455.chunk.js.map": "/static/js/453.70643455.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fd38a36f.css",
+    "static/js/main.8b2f1804.js"
+  ]
+}
